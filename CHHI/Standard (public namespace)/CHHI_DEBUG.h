@@ -9,6 +9,7 @@
 // these same macro values. Different CHHI debug macro values will
 // cause different .cpp to see different C++ template code.
 
+#pragma message( "CHHI Loaded: " __FILE__ ) 
 
 // concrete xxx_DEBUG macros for various CHHI libraries/modules (examples):
 #define MyLibname_DEBUG 3
