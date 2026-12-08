@@ -1,6 +1,7 @@
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
 #include <windowsx.h>
+// #include <ShlObj-winxp-patch.h> // Enable this to avoid VC2015 tagGPFIDL_FLAGS warning
 #include <ShellAPI.h>
 #include <CommCtrl.h>
 #include <tchar.h>
@@ -22,8 +23,8 @@
 #define CHHI_ALL_IMPL
 
 // These .h are from __chjcxx git-module
+#include <CHHI_vaDBG_is_vaDbgTs.h>
 #include <msvc_extras.h>
-#include <vaDbgTs.h>
 #include <mswin/utils_env.h>
 #include <mswin/utils_wingui.h>
 #include <mswin/JULayout2.h>

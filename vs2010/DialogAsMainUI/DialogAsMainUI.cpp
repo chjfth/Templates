@@ -1,6 +1,7 @@
 ﻿#define WIN32_LEAN_AND_MEAN
 #include <windows.h>
 #include <windowsx.h>
+// #include <ShlObj-winxp-patch.h> // Enable this to avoid VC2015 tagGPFIDL_FLAGS warning
 #include <CommCtrl.h>
 #include <tchar.h>
 #include <stdio.h>
@@ -18,11 +19,11 @@
 #else
 // For use in chj git-repo dir-tree
 #define CHHI_ALL_IMPL
-#include <mswin/JULayout2.h>
 
-#include <vaDbgTs.h>
+#include <CHHI_vaDBG_is_vaDbgTs.h>
 #include <mswin/utils_env.h>
 #include <mswin/utils_wingui.h>
+#include <mswin/JULayout2.h>
 
 #endif // 10000
 
